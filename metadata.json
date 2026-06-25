@@ -1,0 +1,6 @@
+{
+  "name": "Maintenance Page",
+  "description": "An interactive, beautifully animated maintenance page featuring live countdown timers, component status indicators, notification updates, and playful animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
